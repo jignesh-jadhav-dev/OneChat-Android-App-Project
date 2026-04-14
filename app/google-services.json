@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "542930381282",
+    "firebase_url": "https://messanger-52d85-default-rtdb.firebaseio.com",
+    "project_id": "messanger-52d85",
+    "storage_bucket": "messanger-52d85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542930381282:android:583e4c6d380c5640d631bb",
+        "android_client_info": {
+          "package_name": "com.example.messanger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcadrKkljKmAIKJt9fgUCqCwxo8QduHcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

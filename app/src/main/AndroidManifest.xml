@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/applogo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/applogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Messanger"
+        tools:targetApi="31">
+        <activity
+            android:name=".imageView901"
+            android:exported="false" />
+        <activity
+            android:name=".imageView811"
+            android:exported="false" />
+        <activity
+            android:name=".imageView9"
+            android:exported="false" />
+        <activity
+            android:name=".imageView8"
+            android:exported="false" />
+        <activity
+            android:name=".imageView10"
+            android:exported="false" />
+        <activity
+            android:name=".imageView11"
+            android:exported="false" />
+        <activity
+            android:name=".imageView6"
+            android:exported="false" />
+        <activity
+            android:name=".imageView5"
+            android:exported="false" />
+        <activity
+            android:name=".imageView3"
+            android:exported="false" />
+        <activity
+            android:name=".commu1"
+            android:exported="false" />
+        <activity
+            android:name=".logout321"
+            android:exported="false" />
+        <activity
+            android:name=".setting123"
+            android:exported="false" />
+        <activity
+            android:name=".setting213"
+            android:exported="false" />
+        <activity
+            android:name=".videocall21"
+            android:exported="false" />
+        <activity
+            android:name=".voicecall01"
+            android:exported="false" />
+        <activity
+            android:name=".camerafeature"
+            android:exported="false" />
+        <activity
+            android:name=".gallary01"
+            android:exported="false" />
+        <activity
+            android:name=".communication"
+            android:exported="false" />
+        <activity
+            android:name=".information"
+            android:exported="false" />
+        <activity
+            android:name=".voicecall1"
+            android:exported="false" />
+        <activity
+            android:name=".voicecall"
+            android:exported="false" />
+        <activity
+            android:name=".gallary"
+            android:exported="false" />
+        <activity
+            android:name=".Profile"
+            android:exported="false" />
+        <activity
+            android:name=".calling_class"
+            android:exported="false" />
+        <activity
+            android:name=".setting"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".chatwindo"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".registration"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".login"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".splash"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+    </application>
+
+</manifest>

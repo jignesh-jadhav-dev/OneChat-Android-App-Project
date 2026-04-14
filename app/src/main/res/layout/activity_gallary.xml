@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:layout_marginTop="@dimen/_30sdp"
+    android:layout_marginBottom="@dimen/_20sdp"
+    android:layout_marginStart="@dimen/_5sdp"
+    android:layout_marginEnd="@dimen/_5sdp"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:layout_marginTop="@dimen/_40sdp"
+        android:id="@+id/imgGallery"
+        android:layout_width="@dimen/_200sdp"
+        android:layout_height="@dimen/_200sdp"
+        android:scaleType="fitXY"
+        android:background="@drawable/imageadd"/>
+
+    <Button
+        android:id="@+id/btnGallary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_50sdp"
+        android:textSize="@dimen/_14sdp"
+        android:text="Open Gallary"
+        />
+
+
+
+    <Button
+        android:id="@+id/backbutton01"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:text="BACK"
+        />
+
+
+</LinearLayout>
